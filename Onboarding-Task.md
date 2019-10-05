@@ -1,0 +1,14 @@
+Your task is to create a PCB for a potentiometer. This PCB should be square, 4cmx4cm, with M3 mounting holes in each corner, offset 5mm from each side. This PCB should have a potentiometer in the middle of it, specifically [this one](https://www.bourns.com/docs/Product-Datasheets/PDB12.pdf), as well, it should have a 3-pin, 0.1" pin header connected to each of the terminals on the potentiometer, with each of the pins labelled on the silkscreen.
+
+Here is an itemised list to help get you started and on track.
+
+- Create the board outline.
+- Create the mounting holes in each corner.
+- Create the device (symbol, footprint, then device) for the potentiometer in Eagle. Reference the recommended PCB layout section in the potentiometer datasheet.
+- Add the 3-pin 0.1" header (should be in the standard Eagle libraries).
+- Route all the connections to the pins
+
+[Refer to this Eagle tutorial for help.](https://www.youtube.com/watch?v=mDq3ly9QxTE)
+
+
+Once you are done this, create a new branch named `onboarding-yourname`, and make a pull request to `master`.
