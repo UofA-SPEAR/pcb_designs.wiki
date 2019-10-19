@@ -13,5 +13,7 @@ Here is an itemised list to help get you started and on track.
 
 [Refer to this Eagle tutorial for help.](https://www.youtube.com/watch?v=mDq3ly9QxTE)
 
+As well, [this](https://alternatezone.com/electronics/files/PCBDesignTutorialRevA.pdf) is an extremely good resource for PCB design.
+
 
 Once you are done this, create a new branch named `onboarding-yourname`, and make a pull request to `master`.
