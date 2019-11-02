@@ -1,5 +1,15 @@
 There are a few nuances for using EAGLE that may not be immediate.
 
+# Ctrl Click Panning
+
+The default method of panning around in EAGLE is garbage. I recommend setting ctrl click.
+
+In the EAGLE command prompt. (text bar on the top of the program)
+
+```
+set Interface.UseCtrlForPanning 1
+```
+
 # Directories
 
 EAGLE has a few sets of directories that are used to make opening projects and libraries easier.
@@ -14,12 +24,3 @@ This option adds directories to the Directories sub tab in the control panel. Th
 
 This does the same thing as the above. I recommend adding `pcb_designs/eagle_libs` to this.
 
-# Ctrl Click Panning
-
-The default method of panning around in EAGLE is garbage. I recommend setting ctrl click.
-
-In the EAGLE command prompt. (text bar on the top of the program)
-
-```
-set Interface.UseCtrlForPanning 1
-```
