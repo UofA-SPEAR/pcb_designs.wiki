@@ -28,5 +28,6 @@ Key systems that need to be designed for this are:
 
 ## URC
 
+- Arm motor control drivers
 - LED indication of rover status
 - URC science payload
