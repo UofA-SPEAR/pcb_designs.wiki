@@ -23,5 +23,10 @@ Key systems that need to be designed for this are:
 ## CIRC
 
 - Arm motor control drivers
-- Science payload
-- 
+- CIRC science payload
+- Dosimeter interface complete (details TBA)
+
+## URC
+
+- LED indication of rover status
+- URC science payload
