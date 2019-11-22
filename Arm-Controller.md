@@ -1,0 +1,72 @@
+# Current Status
+
+### Finished design, Not tested.
+
+# Requirements
+
+## Must Haves
+
+* Handle Currents at 20A, with peak at 30A.
+* Connector (J3) for Potentiometer/Sensor.
+* Change CAN ID based on hardware switch.
+
+## Should Haves
+
+* CAN re-configurability
+* Handle moreee current
+
+# Design Overview
+
+Components:
+
+* SPEAR SPEEDY(Control)
+* DRV8701P/DRV8701E (Gate Driver) (codes can be different from different IC)
+* STL90N6F7 (NMOSFET for H-Bridge)
+* NC7SZ157P6X (Digital MUX)
+* TS5A3357D (Analog MUX) 
+
+Connection for SPEEDY to DRV8701:
+
+| SPEEDY | DRV8701 |
+| --- | --- |
+| B8 | IN1/PH |
+| B9 | IN2/EN | 
+| B7 | nFAULT |
+| B5 | nSLEEP |
+| B14 | SNSOUT |
+| A4 | VREF |
+| A1 | SO |
+
+Also, there is a J3 Connector. 2 Pins of this connector is connected 2 MUX (IC1, IC2) so that you can select the pin using software
+* For IC1:
+
+| SPEEDY | IC1 |
+| --- | --- |
+| A15 | IN0 | 
+| A5/SCK | IN1 |
+| B2 | CC |
+
+* For IC2:
+
+| SPEEDY | IC2 |
+| --- | --- |
+| B10 | IN0 | 
+| A6/MISO | IN1 |
+| A0 | IN2 |
+| B0 | C0 |
+| B1 | C1 |
+
+# Design Notes
+
+IDRIVE of DRV8701 is set at 33kOhm (R4), it will provide sink current at 25mA and source current at 12.5mA. In order to change this current, replace R4 with different value based on Table 5 pg 20 of DRV8701 datasheet. 
+
+Current Sense Resistor (R3) is 5mOhm, this combines with DAC from VREF can set the current limit up to 30A (not recommended for long run on motor). Full Formula is on pg 16, with Av = 20V/V, Voff = 50mV, Rsense = 0.005Ohm, and you set the VREF using DAC pin on SPEEDY (A4).
+
+# Pictures
+
+## Layout
+
+Comming Soon
+
+## Assembled
+
