@@ -20,7 +20,7 @@
 Components:
 
 * SPEAR SPEEDY(Control)
-* DRV8701P/DRV8701E (Gate Driver) (codes can be different from different IC)
+* DRV8701E (Gate Driver)
 * STL90N6F7 (NMOSFET for H-Bridge)
 * NC7SZ157P6X (Digital MUX)
 * TS5A3357D (Analog MUX) 
