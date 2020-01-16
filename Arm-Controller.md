@@ -1,6 +1,6 @@
 # Current Status
 
-### Finished design, Not tested.
+### Finished design, Tested with low current, works. No magic smoke found yet :))
 
 # Requirements
 
