@@ -58,6 +58,17 @@ Also, there is a J3 Connector. 2 Pins of this connector is connected 2 MUX (IC1,
 
 The mux pins are CC, C0, and C1.
 
+## Pin configurations:
+
+### Analog in (POT)
+CC = 0, C0 = 0, C1 = 1
+
+### SPI
+CC = 1, C0 = 1, C1 = 0
+
+### Quadrature encoder
+We need to bodge it... :(
+
 # Design Notes
 
 IDRIVE of DRV8701 is set at 33kOhm (R4), it will provide sink current at 25mA and source current at 12.5mA. In order to change this current, replace R4 with different value based on Table 5 pg 20 of DRV8701 datasheet. 
