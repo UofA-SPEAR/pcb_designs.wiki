@@ -61,13 +61,16 @@ The mux pins are CC, C0, and C1.
 ## Pin configurations:
 
 ### Analog in (POT)
-CC = 0, C0 = 0, C1 = 1
+- CC = 0, C0 = 0, C1 = 1
+- Solder the 3v3/5v selector to 3v3
 
 ### SPI
-CC = 1, C0 = 1, C1 = 0
+- CC = 1, C0 = 1, C1 = 0
+- Solder the 3v3/5v selector to 3v3 (for the ems22a we have anyways)
 
 ### Quadrature encoder
-We need to bodge it... :( (Fixed for next Version)
+- We need to bodge it... :( (Fixed for next Version)
+- Solder the 3v3/5v selector to 3v3
 
 # Design Notes
 
