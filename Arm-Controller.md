@@ -70,7 +70,7 @@ The mux pins are CC, C0, and C1.
 
 ### Quadrature encoder
 - We need to bodge it... :( (Fixed for next Version)
-- Solder the 3v3/5v selector to 3v3
+- Solder the 3v3/5v selector to 5v
 
 # Design Notes
 
