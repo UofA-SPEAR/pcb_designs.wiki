@@ -67,7 +67,7 @@ CC = 0, C0 = 0, C1 = 1
 CC = 1, C0 = 1, C1 = 0
 
 ### Quadrature encoder
-We need to bodge it... :(
+We need to bodge it... :( (Fixed for next Version)
 
 # Design Notes
 
