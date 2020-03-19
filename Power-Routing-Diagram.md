@@ -1,1 +1,1 @@
-Diagram for layout of wiring and power boards
+![Diagram for layout of wiring and power boards](https://i.gyazo.com/cab2bc267044a566e9a3c4166250a8e4.png)
