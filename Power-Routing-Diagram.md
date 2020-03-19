@@ -1,0 +1,1 @@
+Diagram for layout of wiring and power boards
