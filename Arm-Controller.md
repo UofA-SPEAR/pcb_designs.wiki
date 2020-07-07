@@ -1,6 +1,6 @@
 # Current Status
 
-### Finished design, Tested with low current, works. No magic smoke found yet :))
+### Finished design, Tested on the robots chassis without the encoder. No magic smoke found yet :))
 
 # Requirements
 
