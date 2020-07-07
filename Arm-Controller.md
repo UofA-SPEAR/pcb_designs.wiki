@@ -78,7 +78,7 @@ IDRIVE of DRV8701 is set at 33kOhm (R4), it will provide sink current at 25mA an
 
 Current Sense Resistor (R3) is 5mOhm, this combines with DAC from VREF can set the current limit up to 30A (not recommended for long run on motor). Full Formula is on pg 16, with Av = 20V/V, Voff = 50mV, Rsense = 0.005Ohm, and you set the VREF using DAC pin on SPEEDY (A4).
 
-Due to how incompetent Minh's design is, there is no 5V protection on the rail. Make sure to power off arm controller board or disconnect CAN Bus port so there is no backfeeding 5V back to computer.
+Due to how incompetent Minh's design is, there is no 5V protection on the rail. Make sure to power off arm controller board or disconnect CAN Bus port so there is no backfeeding 5V back to computer.(Fixed on V1.1 Beefy)
 
 And only F3 Variants of the board can run this arm because of the missing Timer on pin B9 to run properly for L4 variant
 # Pictures
