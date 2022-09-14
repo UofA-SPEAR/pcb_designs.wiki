@@ -4,7 +4,7 @@
 There are a few nuances for using EAGLE that may not be immediate.
 
 # 2022 NOTE
-We are switching over to kicad for new designs, but since all our old designs are in eagle is still may be useful to have it install if you are working with old boards and want to look at the schematic. Kicad does have a eagle convert, but it is not 100% accurate. 
+We are switching over to kicad for new designs, but since all our old designs are in EAGLE is still may be useful to have it install if you are working with old boards and want to look at the schematic. Kicad does have a eagle convert, but it is not 100% accurate. 
 
 # Ctrl Click Panning
 
