@@ -1,1 +1,1 @@
-Kicad can be downloaded from their website (here)[https://www.kicad.org/download/].
+Kicad can be downloaded from their website [here](https://www.kicad.org/download/).
